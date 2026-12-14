@@ -60,3 +60,12 @@ fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
+
+# 本项目构建产物与本地文件
+.DS_Store
+sshWatcher
+sshWatcher.app/
+sshWatcher.dmg
+dmg_rw.dmg
+dmg_stage/
+状态栏样式对比.png
