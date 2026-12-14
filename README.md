@@ -24,7 +24,7 @@
 
 ![设置面板](docs/settings-panel.png)
 
-状态栏面板样式（单卡 / 多卡 / CPU 柱）：
+状态栏面板样式（单卡 / 多卡 / CPU 柱），左侧为实际尺寸 40×20 pt，右侧为放大示意：
 
 ![状态栏样式](docs/menubar-styles.png)
 
